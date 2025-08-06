@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Roboto', sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+
+
+  background-image: url('https://images.seeklogo.com/logo-png/12/2/sc-corinthians-paulista-logo-png_seeklogo-123174.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50% auto;
+  background-attachment: fixed;
+}
+
+
+
+.container {
+  position: relative;
+  background-color: #1c1c1c;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  border: 2px solid #fff
+}
